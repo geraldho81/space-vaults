@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Space Vaults: Colocation Racks and Cloud Compute</title>
+  <meta name="description" content="Space Vaults provides server colocation racks and on-demand cloud compute linked inside five metro facilities." />
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://api.fontshare.com/v2/css?f[]=switzer@400,500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- Top Utility Banner above Retracting Nav -->
+  <div class="top-banner" id="topBanner">
+    <div class="container top-banner__inner">
+      <span>Cloud virtual machines and physical server colocation</span>
+      <span>Singapore, Tokyo, Frankfurt, London, New York</span>
+    </div>
+  </div>
+
+  <!-- Retracting Edge-Aligned Navigation Bar -->
+  <header class="site-nav" id="siteNav">
+    <div class="container site-nav__inner">
+      <a class="wordmark" href="#main" aria-label="Space Vaults home">
+        <svg class="wordmark__icon" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <rect x="2" y="2" width="20" height="20" stroke="currentColor" stroke-width="1.5" />
+          <path d="M7 7H17V17H7V7Z" stroke="currentColor" stroke-width="1.5" />
+          <rect x="10" y="10" width="4" height="4" fill="currentColor" />
+        </svg>
+        <span>Space Vaults</span>
+      </a>
+
+      <nav class="site-nav__links" aria-label="Primary">
+        <a href="#workbench">Workbench</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#locations">Locations</a>
+        <a href="#questions">Questions</a>
+      </nav>
+
+      <div class="site-nav__actions">
+        <a class="btn btn--quiet" href="#start">Request rack</a>
+        <button class="nav-toggle" type="button" id="navToggle" aria-expanded="false" aria-controls="mobileDrawer">Menu</button>
+      </div>
+    </div>
+
+    <nav class="mobile-drawer" id="mobileDrawer" aria-label="Mobile" hidden>
+      <a href="#workbench">Workbench</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#locations">Locations</a>
+      <a href="#questions">Questions</a>
+      <a class="btn btn--primary" href="#start">Request rack</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Section 1: Settled Hero with MotionSites Dark Vault Video -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <h1>Colocation racks and cloud servers.</h1>
+          <p class="lead">Launch virtual machines in seconds or rack your own servers.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#workbench" id="heroCloudBtn">Deploy a node</a>
+            <a class="btn btn--quiet" href="#workbench" id="heroColoBtn">Configure a rack</a>
+          </div>
+        </div>
+
+        <figure class="hero__stage ticks" data-loop>
+          <video
+            class="hero__video"
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="metadata"
+            poster="poster-vault.png"
+            aria-label="Kinetic digital infrastructure pattern"
+          >
+            <source src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260418_063509_7d167302-4fd4-480b-8260-18ab572333d4.mp4" type="video/mp4" />
+          </video>
+          <figcaption class="hero__caption">
+            <span class="measure">SGP-1, TYO-1, FRA-1, LON-1, NYC-1</span>
+            <button class="btn btn--quiet loop-btn" type="button" data-loop-toggle>Pause</button>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Section 2: Pinned Workbench (Product at Work) -->
+    <section class="section" id="workbench">
+      <div class="container workbench__grid">
+        <div class="workbench__pinned">
+          <div class="well ticks switch" data-switch>
+            <div class="seg" role="tablist" aria-label="Infrastructure mode">
+              <button class="seg__tab" type="button" role="tab" aria-selected="true" aria-controls="panel-cloud" id="tab-cloud">Cloud node</button>
+              <button class="seg__tab" type="button" role="tab" aria-selected="false" aria-controls="panel-colo" id="tab-colo" tabindex="-1">Colocation rack</button>
+            </div>
+
+            <!-- Cloud Node Builder -->
+            <section class="wb-panel" role="tabpanel" id="panel-cloud" aria-labelledby="tab-cloud">
+              <fieldset class="seg-group">
+                <legend>Compute class</legend>
+                <div class="seg-radios">
+                  <input type="radio" name="cloud-tier" id="ct-basic" value="basic" checked />
+                  <label for="ct-basic">Basic</label>
+                  <input type="radio" name="cloud-tier" id="ct-dedicated" value="dedicated" />
+                  <label for="ct-dedicated">Dedicated</label>
+                  <input type="radio" name="cloud-tier" id="ct-memory" value="memory" />
+                  <label for="ct-memory">Memory</label>
+                  <input type="radio" name="cloud-tier" id="ct-gpu" value="gpu" />
+                  <label for="ct-gpu">GPU</label>
+                </div>
+              </fieldset>
+
+              <fieldset class="seg-group">
+                <legend>Facility metro</legend>
+                <div class="seg-radios">
+                  <input type="radio" name="cloud-metro" id="cm-sgp1" value="sgp1" checked />
+                  <label for="cm-sgp1">SGP-1</label>
+                  <input type="radio" name="cloud-metro" id="cm-tyo1" value="tyo1" />
+                  <label for="cm-tyo1">TYO-1</label>
+                  <input type="radio" name="cloud-metro" id="cm-fra1" value="fra1" />
+                  <label for="cm-fra1">FRA-1</label>
+                  <input type="radio" name="cloud-metro" id="cm-lon1" value="lon1" />
+                  <label for="cm-lon1">LON-1</label>
+                  <input type="radio" name="cloud-metro" id="cm-nyc1" value="nyc1" />
+                  <label for="cm-nyc1">NYC-1</label>
+                </div>
+              </fieldset>
+
+              <dl class="ledger">
+                <div><dt>Hardware allocation</dt><dd class="measure" id="wbCloudSpec">1 vCPU, 1 GB RAM, 25 GB NVMe</dd></div>
+                <div><dt>Transfer allowance</dt><dd class="measure" id="wbCloudTransfer">1 TB monthly</dd></div>
+                <div><dt>Hourly and monthly cap</dt><dd class="measure" id="wbCloudPrice">$0.006/hr ($4.00/mo)</dd></div>
+              </dl>
+
+              <div class="cli-box">
+                <code class="measure" id="wbCliCmd">svctl vault create --region sgp1 --plan b-1vcpu-1gb</code>
+                <button class="btn btn--quiet" type="button" id="wbCopyBtn">Copy</button>
+              </div>
+            </section>
+
+            <!-- Colocation Rack Builder -->
+            <section class="wb-panel" role="tabpanel" id="panel-colo" aria-labelledby="tab-colo" hidden>
+              <fieldset class="seg-group">
+                <legend>Rack footprint</legend>
+                <div class="seg-radios">
+                  <input type="radio" name="colo-size" id="cs-1u" value="1u" />
+                  <label for="cs-1u">1U space</label>
+                  <input type="radio" name="colo-size" id="cs-10u" value="10u" />
+                  <label for="cs-10u">10U quarter</label>
+                  <input type="radio" name="colo-size" id="cs-21u" value="21u" />
+                  <label for="cs-21u">21U half</label>
+                  <input type="radio" name="colo-size" id="cs-42u" value="42u" checked />
+                  <label for="cs-42u">42U cabinet</label>
+                </div>
+              </fieldset>
+
+              <fieldset class="seg-group">
+                <legend>Power feed</legend>
+                <div class="seg-radios">
+                  <input type="radio" name="colo-power" id="cp-n1" value="n1" />
+                  <label for="cp-n1">N+1 single feed</label>
+                  <input type="radio" name="colo-power" id="cp-2n" value="2n" checked />
+                  <label for="cp-2n">2N A+B dual feeds</label>
+                </div>
+              </fieldset>
+
+              <fieldset class="seg-group">
+                <legend>Uplink cross-connect</legend>
+                <div class="seg-radios">
+                  <input type="radio" name="colo-net" id="cn-1g" value="1g" />
+                  <label for="cn-1g">1 Gbps</label>
+                  <input type="radio" name="colo-net" id="cn-10g" value="10g" checked />
+                  <label for="cn-10g">10 Gbps</label>
+                  <input type="radio" name="colo-net" id="cn-100g" value="100g" />
+                  <label for="cn-100g">100 Gbps</label>
+                </div>
+              </fieldset>
+
+              <dl class="ledger">
+                <div><dt>Physical enclosure</dt><dd class="measure" id="wbColoEnclosure">42U locking cabinet</dd></div>
+                <div><dt>Electrical circuit</dt><dd class="measure" id="wbColoPower">2N A+B redundant feeds</dd></div>
+                <div><dt>Catalog estimate</dt><dd class="measure" id="wbColoPrice">$1,474.00/mo</dd></div>
+              </dl>
+            </section>
+          </div>
+        </div>
+
+        <div class="workbench__stages">
+          <div class="head-block">
+            <h2>Racks and cloud nodes</h2>
+            <p class="lead">Choose a virtual machine or cabinet on the left to check specs and rates.</p>
+          </div>
+
+          <article class="stage-item" data-reveal style="--i: 0;">
+            <h3>Cloud compute</h3>
+            <p>Linux virtual machines on NVMe storage billed hourly up to a monthly cap.</p>
+          </article>
+
+          <article class="stage-item" data-reveal style="--i: 1;">
+            <h3>Physical colocation</h3>
+            <p>Locking 1U to 42U racks for your own servers with escorted floor access.</p>
+          </article>
+
+          <article class="stage-item" data-reveal style="--i: 2;">
+            <h3>Fiber cross-connects</h3>
+            <p>Layer-2 links connect your cabinet to your cloud network inside the same building.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Pricing Table with Period Switch -->
+    <section class="section band" id="pricing">
+      <div class="container">
+        <div class="head-split">
+          <div>
+            <h2>Catalog pricing</h2>
+            <p class="lead">Cloud nodes cap at the monthly rate; colocation bills monthly.</p>
+          </div>
+
+          <fieldset class="seg period-switch">
+            <legend class="visually-hidden">Billing period</legend>
+            <input type="radio" name="billing-period" id="bp-monthly" value="monthly" checked />
+            <label for="bp-monthly">Monthly</label>
+            <input type="radio" name="billing-period" id="bp-hourly" value="hourly" />
+            <label for="bp-hourly">Hourly</label>
+          </fieldset>
+        </div>
+
+        <div class="table-wrap">
+          <table class="spec-table">
+            <thead>
+              <tr>
+                <th>Offering</th>
+                <th>Allocation</th>
+                <th>Network</th>
+                <th class="num">Rate</th>
+              </tr>
+            </thead>
+            <tbody id="pricingBody">
+              <tr>
+                <td>Basic cloud node</td>
+                <td class="measure">1 vCPU, 1 GB RAM, 25 GB NVMe</td>
+                <td class="measure">1 TB transfer</td>
+                <td class="num measure" data-monthly="$4.00 / mo" data-hourly="$0.006 / hr">$4.00 / mo</td>
+              </tr>
+              <tr>
+                <td>Dedicated CPU node</td>
+                <td class="measure">2 vCPU, 4 GB RAM, 80 GB NVMe</td>
+                <td class="measure">4 TB transfer</td>
+                <td class="num measure" data-monthly="$36.00 / mo" data-hourly="$0.054 / hr">$36.00 / mo</td>
+              </tr>
+              <tr>
+                <td>GPU compute node</td>
+                <td class="measure">1x L40S, 64 GB RAM, 500 GB NVMe</td>
+                <td class="measure">10 TB transfer</td>
+                <td class="num measure" data-monthly="$490.00 / mo" data-hourly="$0.729 / hr">$490.00 / mo</td>
+              </tr>
+              <tr>
+                <td>Shared colocation</td>
+                <td class="measure">1U space, single power feed</td>
+                <td class="measure">1 Gbps port optional</td>
+                <td class="num measure" data-monthly="$89.00 / mo" data-hourly="Monthly term">$89.00 / mo</td>
+              </tr>
+              <tr>
+                <td>Full 42U cabinet</td>
+                <td class="measure">42U locked, 2N A+B feeds</td>
+                <td class="measure">10G or 100G cross-connect</td>
+                <td class="num measure" data-monthly="$1,090.00 / mo" data-hourly="Monthly term">$1,090.00 / mo</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Metro Facilities -->
+    <section class="section" id="locations">
+      <div class="container">
+        <div class="head-block">
+          <h2>Five metro facilities</h2>
+          <p class="lead">Cloud hypervisors and colocation halls operate in the same buildings.</p>
+        </div>
+
+        <div class="table-wrap">
+          <table class="spec-table">
+            <thead>
+              <tr>
+                <th>City</th>
+                <th>Site code</th>
+                <th>Colocation</th>
+                <th>Cloud compute</th>
+                <th>Cross-connects</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Singapore</td>
+                <td class="measure">SGP-1</td>
+                <td>1U to 42U, cages</td>
+                <td>Available</td>
+                <td class="measure">1G, 10G, 100G</td>
+              </tr>
+              <tr>
+                <td>Tokyo</td>
+                <td class="measure">TYO-1</td>
+                <td>1U to 42U</td>
+                <td>Available</td>
+                <td class="measure">1G, 10G, 100G</td>
+              </tr>
+              <tr>
+                <td>Frankfurt</td>
+                <td class="measure">FRA-1</td>
+                <td>1U to 42U, cages</td>
+                <td>Available</td>
+                <td class="measure">1G, 10G, 100G</td>
+              </tr>
+              <tr>
+                <td>London</td>
+                <td class="measure">LON-1</td>
+                <td>1U to 42U</td>
+                <td>Available</td>
+                <td class="measure">1G, 10G, 100G</td>
+              </tr>
+              <tr>
+                <td>New York</td>
+                <td class="measure">NYC-1</td>
+                <td>1U to 42U, cages</td>
+                <td>Available</td>
+                <td class="measure">1G, 10G, 100G</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Questions as Rows -->
+    <section class="section" id="questions">
+      <div class="container">
+        <div class="head-block">
+          <h2>Common questions</h2>
+        </div>
+
+        <div class="rows">
+          <div class="row-item">
+            <h3>How does cloud billing work?</h3>
+            <p>Instances bill hourly up to the monthly cap shown above.</p>
+          </div>
+          <div class="row-item">
+            <h3>Can racks reach cloud nodes?</h3>
+            <p>Yes. Private fiber cross-connects join your cabinet to your cloud network.</p>
+          </div>
+          <div class="row-item">
+            <h3>What power options exist?</h3>
+            <p>Select an N+1 single feed or dual 2N A+B redundant circuits.</p>
+          </div>
+          <div class="row-item">
+            <h3>Can I tour a facility first?</h3>
+            <p>Yes. Request an escorted site visit using the form below.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Short Action Band Close -->
+    <section class="section band" id="start">
+      <div class="container close-band">
+        <div class="close-band__copy">
+          <h2>Start a node or reserve a rack</h2>
+          <p class="lead">Enter your work email for cloud access or a site visit.</p>
+        </div>
+
+        <form class="signup" data-endpoint="" novalidate>
+          <label for="workEmail">Work email</label>
+          <div class="signup__row">
+            <input id="workEmail" name="email" type="email" autocomplete="email" placeholder="name@example.com" required />
+            <button class="btn btn--primary" type="submit">Request access</button>
+          </div>
+          <p class="signup__help" id="emailHelp" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Index Footer -->
+  <footer class="site-footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <strong>Space Vaults</strong>
+        <p>Colocation infrastructure and cloud compute.</p>
+      </div>
+      <div class="footer__col">
+        <a href="#workbench">Cloud workbench</a>
+        <a href="#pricing">Catalog pricing</a>
+      </div>
+      <div class="footer__col">
+        <a href="#workbench">Colocation racks</a>
+        <a href="#locations">Metro facilities</a>
+      </div>
+      <div class="footer__col">
+        <a href="#questions">Questions</a>
+        <a href="#start">Request access</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
